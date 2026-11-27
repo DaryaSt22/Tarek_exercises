@@ -6,4 +6,6 @@ number = int(input())
 
 if number > 0:
     number = number * (number - 1)
-print(number)
+    print(number)
+elif number < 0:
+    print("Only positive number")
