@@ -4,5 +4,6 @@
 
 number = int(input())
 
-for i in range(0, 1 * number):
-    print(i)
+if number > 0:
+    number = number * (number - 1)
+print(number)
