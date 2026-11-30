@@ -57,4 +57,25 @@ age = int(input("Age: "))
 if age >= 18:
     print("You can vote")
 
-# 76.
+# 76. Program: Guessing game (infinite loop until guess equals secret)
+# Lines:
+# A. secret = 7
+# B. guess = int(input("Guess: "))
+# C. if guess == secret:
+# D. print("Correct!")
+# E. break
+# F. while True:
+
+secret = 7
+guess = int(input("Guess: "))
+while True:
+    if guess == secret:
+        break
+    print("Correct!")
+
+secret = 7
+while True:
+    guess = int(input("Guess: "))
+    if guess == secret:
+        print("Correct!")
+        break
