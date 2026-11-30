@@ -21,3 +21,6 @@ print(5 / 2)
 # 40. A for loop can iterate over strings, lists, and dictionaries. ______
 # True
 
+
+
+
