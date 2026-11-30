@@ -33,3 +33,8 @@
 # To prevent a TypeError, convert both values to the same type before combining them
 
 # 60. What is the difference between a while loop and a for loop?
+# A for loop iterates over the items of an iterable
+# (such as a list, string, dictionary, or range()) and ends automatically
+# when all items have been processed. It is used when the number of iterations is known or determined by the sequence.
+# A while loop repeats as long as its condition is true,
+# so it is used when the number of iterations is not known in advance.
