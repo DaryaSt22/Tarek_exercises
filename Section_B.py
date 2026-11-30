@@ -9,9 +9,13 @@
 # 25. To start an infinite loop: while ______:
 while True:
     print("Welcome to Section B")
-
 # 26. In a for loop over a list, the variable takes each ______ in order.
+# element
 # 27. The ______ operator is used to join two strings.
+# +
 # 28. if x > 0 and x < 10: can be written as if ______ < x < ______:
+# if 0 < x < 10
 # 29. print("Hello", end="") will print without a ______ at the end.
+# space
 # 30. To convert a string "42" to an integer: int(______)
+# int("42")
