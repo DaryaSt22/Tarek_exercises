@@ -11,5 +11,15 @@ for i in range(5):
     print(i)
 
 # 44
+x = int(input("Please enter a number: "))
 if x == 10:
     print("x is 10")
+
+# 45
+age = input("Age: ")
+print("Next year you will be", int(age) + 1)
+
+# 46
+i = 0
+while i > 5:
+    print(i)
