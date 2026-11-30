@@ -32,11 +32,11 @@ while i >= 1:
 
 num = int(input("Enter a number: "))
 if num > 0:
-    print("Zero")
+    print("Positive")
 elif num < 0:
     print("Negative")
 else:
-    print("Positive")
+    print("Zero")
 
 # 74. Program: Prints even numbers from 0 to 10 using for
 # A. if i % 2 == 0:
