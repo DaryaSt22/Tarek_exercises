@@ -12,4 +12,16 @@ print("Hello,", name)
 for i in range(1,11):
     print(i)
 
-# 63.
+# 63. Write an if statement that prints "Adult" if age >= 18, else prints "Minor".
+# if ___________________:
+# print("Adult")
+# else:
+# print("Minor")
+
+age = int(input("Enter your age: "))
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+
+# 64.
