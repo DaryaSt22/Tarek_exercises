@@ -22,4 +22,4 @@
 # 10. Displays output to the console.
 
 # Answers:
-# 1.g   2.b   3.c   4.i   5. __   6.a   7.   8.f    9.e   10.h
+# 1.g   2.b   3.c   4.i   5.j  6.a   7.d   8.f    9.e   10.h
