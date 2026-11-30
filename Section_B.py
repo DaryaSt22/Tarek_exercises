@@ -19,4 +19,3 @@ while True:
 # newline
 # 30. To convert a string "42" to an integer: int(______)
 # int("42")
-
