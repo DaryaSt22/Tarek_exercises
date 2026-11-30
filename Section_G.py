@@ -24,4 +24,13 @@ if age >= 18:
 else:
     print("Minor")
 
-# 64.
+# 64. Write a while loop that prints numbers 0, 1, 2, 3, 4.
+# i = 0
+# while ___________________:
+# print(i)
+# i += 1
+
+i = 0
+while i < 5:
+    print(i)
+    i += 1
