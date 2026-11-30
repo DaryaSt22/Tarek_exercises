@@ -59,5 +59,6 @@ while count <= 5:
     count += 1
 
 # 70. Write an if statement that checks if variable finished is False.
-if  :
+finished = False
+if not finished:
     print("Not finished yet")
