@@ -72,3 +72,16 @@ while True:
     if guess == secret:
         print("Correct!")
         break
+
+# 77. Program: Prints "Hello" 3 times using a for loop
+# A. for i in range(3):
+# B. print("Hello")
+
+for i in range(3):
+    print("Hello")
+
+# 78. Program: Converts Celsius to Fahrenheit
+# A. fahrenheit = celsius * 9/5 + 32
+# B. celsius = float(input("Enter Celsius: "))
+# C. print("Fahrenheit:", fahrenheit)
+
