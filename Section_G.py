@@ -43,3 +43,8 @@
 s = "s"
 upper_s = s.upper()
 print(upper_s)
+
+# 67. Create a list numbers containing the values 1, 2, 3, 4, 5.
+numbers = [1, 2, 3, 4, 5]
+
+# 68.
