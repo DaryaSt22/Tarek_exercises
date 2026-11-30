@@ -24,5 +24,12 @@
 # it divides and rounds the result down to the nearest integer (e.g., 7 // 2 gives 3).
 
 # 58. What is short-circuit evaluation in logical operators?
+# Short-circuit evaluation means that Python stops evaluating a logical expression
+# as soon as the result is determined. With and, if the first operand is falsy,
+# the second is not evaluated. With or, if the first operand is truthy,
+# the second is not evaluated. The expression returns the last operand that was evaluated.
+
 # 59. How can you prevent a TypeError when adding a number to a string?
+# To prevent a TypeError, convert both values to the same type before combining them
+
 # 60. What is the difference between a while loop and a for loop?
