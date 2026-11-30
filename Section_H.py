@@ -67,13 +67,6 @@ if age >= 18:
 # F. while True:
 
 secret = 7
-guess = int(input("Guess: "))
-while True:
-    if guess == secret:
-        break
-    print("Correct!")
-
-secret = 7
 while True:
     guess = int(input("Guess: "))
     if guess == secret:
