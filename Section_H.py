@@ -85,3 +85,27 @@ for i in range(3):
 # B. celsius = float(input("Enter Celsius: "))
 # C. print("Fahrenheit:", fahrenheit)
 
+celsius = float(input("Enter Celsius: "))
+fahrenheit = celsius * 9/5 + 32
+print("Fahrenheit:", fahrenheit)
+
+# 79. Program: Prints the length of a string
+# A. s = input("Enter a string: ")
+# B. print(len(s))
+
+s = input("Enter a string: ")
+print(len(s))
+
+# 80. Program: Checks if a number is even or odd
+# Lines:
+# A. if num % 2 == 0:
+# B. print("Even")
+# C. num = int(input("Enter number: "))
+# D. else:
+# E. print("Odd")
+
+num = int(input("Enter number: "))
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
