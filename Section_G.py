@@ -34,3 +34,9 @@ i = 0
 while i < 5:
     print(i)
     i += 1
+
+# 65. Complete the ternary to assign status as "pass" if score >= 50 else "fail".
+score = int(input("Enter your score: "))
+status = "pass" if score >= 50 else "fail"
+
+# 66.
