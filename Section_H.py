@@ -1,0 +1,60 @@
+# 71. Program: Adds two numbers entered by the user
+# Lines:
+# A. print("Sum =", a + b)
+# B. a = int(input("Enter first number: "))
+# C. b = int(input("Enter second number: "))
+# D. (empty)
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print("Sum =", a + b)
+
+# 72. Program: Prints numbers 10 to 1 using a while loop
+# A. i = 10
+# B. while i >= 1:
+# C. print(i)
+# D. i -= 1
+
+i = 10
+while i >= 1:
+    print(i)
+    i -= 1
+
+# 73. Program: Checks if a number is positive, negative, or zero
+# Lines:
+# A. elif num < 0:
+# B. num = int(input("Enter a number: "))
+# C. print("Negative")
+# D. if num > 0:
+# E. print("Positive")
+# F. else:
+# G. print("Zero")
+
+num = int(input("Enter a number: "))
+if num > 0:
+    print("Zero")
+elif num < 0:
+    print("Negative")
+else:
+    print("Positive")
+
+# 74. Program: Prints even numbers from 0 to 10 using for
+# A. if i % 2 == 0:
+# B. for i in range(11):
+# C. print(i)
+
+for i in range(11):
+    if i % 2 == 0:
+        print(i)
+
+# 75. Program: Asks user for age and prints if they can vote (age >= 18)
+# Lines:
+# A. age = int(input("Age: "))
+# B. print("You can vote")
+# C. if age >= 18:
+
+age = int(input("Age: "))
+if age >= 18:
+    print("You can vote")
+
+# 76.
