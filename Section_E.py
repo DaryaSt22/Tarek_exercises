@@ -12,8 +12,17 @@
 # increases by step each time, and stops before reaching stop, so stop itself is never included.
 
 # 55. What does the else clause do when attached to a loop?
+# The else clause of a loop (for or while) runs after the loop finishes normally,
+# that is, without being stopped by a break statement.
+
 # 56. Why is indentation important in Python?
+# In Python, indentation is part of the syntax: it defines code blocks
+
 # 57. Explain the difference between // and / operators.
+# The / operator performs true division and always returns a float (e.g., 7 / 2 gives 3.5).
+# The // operator performs floor division:
+# it divides and rounds the result down to the nearest integer (e.g., 7 // 2 gives 3).
+
 # 58. What is short-circuit evaluation in logical operators?
 # 59. How can you prevent a TypeError when adding a number to a string?
 # 60. What is the difference between a while loop and a for loop?
