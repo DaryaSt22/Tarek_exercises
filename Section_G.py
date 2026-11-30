@@ -1,9 +1,15 @@
 # 61. Write code to ask the user for their name and then print "Hello, [name]!".
-# python
 # name = __________________________
 # print("Hello,", name)
 
 name = input("Enter your name: ")
 print("Hello,", name)
 
-# 62.
+# 62. Write a for loop that prints all numbers from 1 to 10.
+# for i in ___________________:
+# print(i)
+
+for i in range(1,11):
+    print(i)
+
+# 63.
