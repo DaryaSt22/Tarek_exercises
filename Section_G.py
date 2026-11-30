@@ -47,4 +47,17 @@ print(upper_s)
 # 67. Create a list numbers containing the values 1, 2, 3, 4, 5.
 numbers = [1, 2, 3, 4, 5]
 
-# 68.
+# 68. Write a conditional that checks if a number x is between 5 and 10 inclusive.
+x = int(input())
+if x > 5 and x < 10:
+    print("In range")
+
+# 69. Write a loop that runs exactly 5 times using while.
+count = 0
+while count <= 5:
+    print("iteration", count)
+    count += 1
+
+# 70. Write an if statement that checks if variable finished is False.
+if ___________________:
+    print("Not finished yet")
