@@ -14,13 +14,12 @@
 # 37. The else clause can be used with while loops but not with for loops. ______
 # False
 # 38. 5 / 2 equals 2.5 in Python 3. ______
-print(5 / 2)
+print(5 / 2
 # True
 # 39. pass is used to exit a loop prematurely. ______
 # False
 # 40. A for loop can iterate over strings, lists, and dictionaries. ______
 # True
-
 
 
 
