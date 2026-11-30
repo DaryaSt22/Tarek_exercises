@@ -16,6 +16,7 @@ while True:
 # 28. if x > 0 and x < 10: can be written as if ______ < x < ______:
 # if 0 < x < 10
 # 29. print("Hello", end="") will print without a ______ at the end.
-# space
+# newline
 # 30. To convert a string "42" to an integer: int(______)
 # int("42")
+
