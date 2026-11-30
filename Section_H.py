@@ -109,3 +109,14 @@ if num % 2 == 0:
     print("Even")
 else:
     print("Odd")
+
+# 71: B, C, A
+# 72: A, B, C, D
+# 73: B, D, E, A, C, F, G
+# 74: B, A, C
+# 75: A, C, B
+# 76: A, F, B, C, D, E
+# 77: A, B
+# 78: B, A, C
+# 79: A, B
+# 80: C, A, B, D, E
